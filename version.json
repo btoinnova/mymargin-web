@@ -1,7 +1,7 @@
 {
-  "versionCode": 171,
-  "versionName": "0.80.28",
+  "versionCode": 172,
+  "versionName": "0.80.29",
   "apkUrl": "https://github.com/btoinnova/mymargin-web/releases/download/latest/mymargin-beta.apk",
-  "notas": "Mas liviana: menos memoria y menos avisos en la notificacion; la lectura no cambia",
+  "notas": "Peajes: ya no sugiere cobrar cruces anteriores al viaje",
   "obligatoria": false
 }
