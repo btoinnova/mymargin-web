@@ -1,7 +1,7 @@
 {
-  "versionCode": 170,
-  "versionName": "0.80.27",
+  "versionCode": 171,
+  "versionName": "0.80.28",
   "apkUrl": "https://github.com/btoinnova/mymargin-web/releases/download/latest/mymargin-beta.apk",
-  "notas": "Lee mejor la tarjeta nueva de Uber: km con decimal perdido, icono pegado a los minutos, recogida lenta y comuna de destino",
+  "notas": "Mas liviana: menos memoria y menos avisos en la notificacion; la lectura no cambia",
   "obligatoria": false
 }
