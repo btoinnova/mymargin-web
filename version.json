@@ -1,7 +1,7 @@
 {
-  "versionCode": 174,
-  "versionName": "0.80.31",
+  "versionCode": 175,
+  "versionName": "0.80.32",
   "apkUrl": "https://github.com/btoinnova/mymargin-web/releases/download/latest/mymargin-beta.apk",
-  "notas": "Protecciones contra cierres inesperados de la app. Guarda el motivo si se cierra. La lectura de ofertas no cambia.",
+  "notas": "Peajes por reclamar: un PDF por autopista (pórticos y horas), para enviarlos por separado.",
   "obligatoria": false
 }
