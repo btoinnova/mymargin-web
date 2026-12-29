@@ -1,7 +1,7 @@
 {
-  "versionCode": 176,
-  "versionName": "0.80.33",
+  "versionCode": 177,
+  "versionName": "0.80.34",
   "apkUrl": "https://github.com/btoinnova/mymargin-web/releases/download/latest/mymargin-beta.apk",
-  "notas": "Peajes por reclamar: el comprobante ahora es un PDF por autopista, con pórticos y horas, para enviar por separado.",
+  "notas": "Comprobante de peajes como imagen por autopista: se guarda en Descargas/Reclamos Uber y se abre para verla.",
   "obligatoria": false
 }
