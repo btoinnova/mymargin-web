@@ -1,7 +1,7 @@
 {
-  "versionCode": 177,
-  "versionName": "0.80.34",
+  "versionCode": 178,
+  "versionName": "0.80.35",
   "apkUrl": "https://github.com/btoinnova/mymargin-web/releases/download/latest/mymargin-beta.apk",
-  "notas": "Comprobante de peajes como imagen por autopista: se guarda en Descargas/Reclamos Uber y se abre para verla.",
+  "notas": "Ahora avisa cuando Costanera Norte rechaza tu clave.",
   "obligatoria": false
 }
