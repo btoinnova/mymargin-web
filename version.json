@@ -1,7 +1,7 @@
 {
-  "versionCode": 180,
-  "versionName": "0.80.37",
+  "versionCode": 181,
+  "versionName": "0.80.38",
   "apkUrl": "https://github.com/btoinnova/mymargin-web/releases/download/latest/mymargin-beta.apk",
-  "notas": "Diseño nuevo MarginTech (paleta Cobalto, fotos de autopista, vidrio) y el botón de comprobante abre Uber.",
+  "notas": "El número grande de Inicio es el recaudado confirmado por Uber/DiDi/Cabify; debajo, lo que te queda. La retención de boleta sube sola: 16 % desde el 1 de enero de 2027.",
   "obligatoria": false
 }
