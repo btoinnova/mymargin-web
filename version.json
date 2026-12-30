@@ -1,7 +1,7 @@
 {
-  "versionCode": 178,
-  "versionName": "0.80.35",
+  "versionCode": 180,
+  "versionName": "0.80.37",
   "apkUrl": "https://github.com/btoinnova/mymargin-web/releases/download/latest/mymargin-beta.apk",
-  "notas": "Ahora avisa cuando Costanera Norte rechaza tu clave.",
+  "notas": "Diseño nuevo MarginTech (paleta Cobalto, fotos de autopista, vidrio) y el botón de comprobante abre Uber.",
   "obligatoria": false
 }
